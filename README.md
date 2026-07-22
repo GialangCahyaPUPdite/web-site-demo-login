@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/images/logo.svg" width="100" alt="AegisAuth Logo">
+  <img src="./assets/images/logo.svg" width="120" height="120" alt="AegisAuth Logo">
 </p>
 
 <h1 align="center">AegisAuth</h1>
