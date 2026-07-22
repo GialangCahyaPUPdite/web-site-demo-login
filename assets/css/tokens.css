@@ -1,0 +1,95 @@
+/* ==========================================================================
+   DESIGN SYSTEM TOKENS
+   Template Universal Login & Register Interaktif beserta CAPTCHA
+   ========================================================================== */
+
+:root {
+  /* --- Color Palette: Cyber Indigo & Slate (Light Mode) --- */
+  --primary: #5200ff;
+  --primary-hover: #4300d1;
+  --primary-light: rgba(82, 0, 255, 0.1);
+  --primary-glow: rgba(82, 0, 255, 0.35);
+  
+  --secondary: #00d2ff;
+  --accent: #10b981; /* Emerald Verified */
+  --accent-glow: rgba(16, 185, 129, 0.35);
+  --danger: #ef4444;
+  --danger-glow: rgba(239, 68, 68, 0.35);
+  --warning: #f59e0b;
+  
+  /* --- Backgrounds & Surfaces (Light) --- */
+  --bg-main: #f0f4fc;
+  --bg-gradient: linear-gradient(135deg, #f0f4fc 0%, #e2eafc 50%, #d7e3fc 100%);
+  --surface-card: rgba(255, 255, 255, 0.82);
+  --surface-card-hover: rgba(255, 255, 255, 0.95);
+  --surface-input: rgba(245, 248, 255, 0.9);
+  --surface-input-focus: #ffffff;
+  --surface-modal: rgba(255, 255, 255, 0.92);
+  --surface-captcha: rgba(235, 242, 255, 0.7);
+  
+  /* --- Text & Typography Colors (Light) --- */
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+  --text-inverse: #ffffff;
+  
+  /* --- Borders & Shadows (Light) --- */
+  --border-color: rgba(15, 23, 42, 0.1);
+  --border-focus: var(--primary);
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 16px 40px rgba(15, 23, 42, 0.12);
+  --shadow-glow: 0 0 25px var(--primary-glow);
+  --backdrop-blur: blur(16px);
+  
+  /* --- Typography Scale & Fonts --- */
+  --font-heading: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  
+  /* --- Transitions & Radii --- */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+  
+  --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-bounce: 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* --- Dark Mode Override --- */
+[data-theme="dark"] {
+  --primary: #6d28ff;
+  --primary-hover: #8347ff;
+  --primary-light: rgba(109, 40, 255, 0.15);
+  --primary-glow: rgba(109, 40, 255, 0.5);
+  
+  --secondary: #38ef7d;
+  --accent: #34d399;
+  --danger: #f87171;
+  
+  /* --- Backgrounds & Surfaces (Dark) --- */
+  --bg-main: #0a0e1a;
+  --bg-gradient: radial-gradient(circle at 10% 20%, #111827 0%, #0a0e1a 60%, #05070f 100%);
+  --surface-card: rgba(17, 24, 39, 0.75);
+  --surface-card-hover: rgba(26, 35, 50, 0.85);
+  --surface-input: rgba(15, 23, 42, 0.65);
+  --surface-input-focus: rgba(30, 41, 59, 0.9);
+  --surface-modal: rgba(17, 24, 39, 0.92);
+  --surface-captcha: rgba(15, 23, 42, 0.85);
+  
+  /* --- Text & Typography Colors (Dark) --- */
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --text-inverse: #0f172a;
+  
+  /* --- Borders & Shadows (Dark) --- */
+  --border-color: rgba(255, 255, 255, 0.08);
+  --border-focus: #8347ff;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 28px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.65);
+  --shadow-glow: 0 0 30px rgba(109, 40, 255, 0.4);
+}
