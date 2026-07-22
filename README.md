@@ -8,6 +8,12 @@
   <b>Template Web Autentikasi (Login & Registrasi) Enterprise beserta CAPTCHA Modular</b>
 </p>
 
+<p align="center">
+  <a href="https://gialangcahyapupdite.github.io/web-site-demo-login/" target="_blank">
+    <img src="https://img.shields.io/badge/🚀_Lihat_Live_Demo-Klik_di_Sini-00d2ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo">
+  </a>
+</p>
+
 <br>
 
 **AegisAuth** adalah template antarmuka autentikasi modern yang dirancang dengan arsitektur *Separation of Concerns* tanpa ketergantungan library berat. Dilengkapi dengan proteksi **CAPTCHA HTML5 Canvas**, validasi real-time, serta penyesuaian tema **Dark & Light Mode** untuk segala perangkat.
@@ -15,6 +21,10 @@
 ## Informasi
 
 Template ini dibuat untuk memudahkan developer dalam menerapkan halaman login interaktif yang estetis, aman, dan berkelas enterprise. Kode terbagi secara modular sehingga sangat mudah dimodifikasi dan diintegrasikan ke dalam proyek berbasis PHP, Node.js, Laravel, maupun framework lainnya.
+
+ **Uji Coba Langsung (Live Demo)**:  
+Anda dapat mengecek dan mencoba interaktivitas form beserta CAPTCHA langsung melalui browser tanpa perlu instalasi via tautan berikut:  
+ **[https://gialangcahyapupdite.github.io/web-site-demo-login/](https://gialangcahyapupdite.github.io/web-site-demo-login/)**
 
 ## Fitur !
 
