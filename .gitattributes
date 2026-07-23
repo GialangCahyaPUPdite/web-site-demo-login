@@ -1,10 +1,4 @@
-# ==============================================================================
-# KONFIGURASI GITHUB LINGUIST (.gitattributes)
-# Mencegah GitHub mengabaikan folder 'assets/' agar JavaScript dan CSS ikut
-# dihitung 100% pada statistik persentase bahasa (Languages Bar) di GitHub.
-# ==============================================================================
 
-# Paksa GitHub Linguist untuk mendeteksi folder assets sebagai kode utama (bukan vendored/generated)
 assets/js/** linguist-vendored=false
 assets/js/** linguist-generated=false
 assets/js/** linguist-detectable=true
@@ -15,7 +9,6 @@ assets/css/** linguist-generated=false
 assets/css/** linguist-detectable=true
 assets/css/** linguist-language=CSS
 
-# Semua file JavaScript dan CSS di dalam proyek wajib masuk hitungan statistik GitHub
 *.js linguist-detectable=true
 *.css linguist-detectable=true
 *.html linguist-detectable=true
